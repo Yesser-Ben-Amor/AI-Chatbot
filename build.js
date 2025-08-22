@@ -69,16 +69,38 @@ dirsToCopy.forEach(dir => {
 // Erstelle Deployment-Konfigurationen mit echten API Keys
 console.log('🔑 Erstelle Deployment-Konfigurationen...');
 
-// Lade lokale Konfiguration
+// Lade Konfiguration (lokal oder Environment Variables)
 let localConfig = null;
-try {
-    const localConfigContent = fs.readFileSync('config-local.js', 'utf8');
-    // Extrahiere die Konfiguration (vereinfacht)
-    eval(localConfigContent.replace('window.LOCAL_CONFIG', 'localConfig'));
-    console.log('✅ Lokale Konfiguration geladen');
-} catch (error) {
-    console.error('❌ Fehler beim Laden der lokalen Konfiguration:', error.message);
-    console.log('💡 Erstelle Platzhalter-Version...');
+
+// Versuche Environment Variables (für Netlify/Vercel)
+if (process.env.OPENAI_API_KEY && process.env.FIREBASE_API_KEY) {
+    localConfig = {
+        FIREBASE: {
+            apiKey: process.env.FIREBASE_API_KEY,
+            authDomain: "chatbot-c7e54.firebaseapp.com",
+            databaseURL: "https://chatbot-c7e54-default-rtdb.europe-west1.firebasedatabase.app",
+            projectId: "chatbot-c7e54",
+            storageBucket: "chatbot-c7e54.appspot.com",
+            messagingSenderId: "1042605775651",
+            appId: "1:1042605775651:web:f0d3c3e8c6c0c9a0f7b7c0"
+        },
+        OPENAI: {
+            apiKey: process.env.OPENAI_API_KEY,
+            model: 'gpt-3.5-turbo',
+            temperature: 0.7
+        }
+    };
+    console.log('✅ Environment Variables geladen');
+} else {
+    // Fallback: Lokale Konfiguration
+    try {
+        const localConfigContent = fs.readFileSync('config-local.js', 'utf8');
+        eval(localConfigContent.replace('window.LOCAL_CONFIG', 'localConfig'));
+        console.log('✅ Lokale Konfiguration geladen');
+    } catch (error) {
+        console.error('❌ Keine Konfiguration gefunden:', error.message);
+        console.log('💡 Erstelle Platzhalter-Version...');
+    }
 }
 
 // Erstelle config.js für Deployment
