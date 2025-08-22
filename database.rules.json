@@ -1,0 +1,15 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null",
+    "chats": {
+      ".read": true,
+      ".write": true,
+      "messages": {
+        ".indexOn": ["timestamp", "uid"],
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}

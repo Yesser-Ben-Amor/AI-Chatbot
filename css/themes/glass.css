@@ -1,0 +1,91 @@
+/* Glass Theme */
+[data-theme="glass"] {
+    --chat-background: rgba(255, 255, 255, 0.1);
+    --chat-header: rgba(255, 255, 255, 0.15);
+    --chat-header-text: #ffffff;
+    --chat-input-background: rgba(255, 255, 255, 0.1);
+    --chat-border: rgba(255, 255, 255, 0.2);
+    --chat-text: #ffffff;
+    --chat-placeholder: rgba(255, 255, 255, 0.6);
+    --chat-dot: #ffffff;
+    --incoming-chat-background: rgba(255, 255, 255, 0.15);
+    --outgoing-chat-background: rgba(255, 255, 255, 0.25);
+    --incoming-chat-text: #ffffff;
+    --outgoing-chat-text: #ffffff;
+}
+
+[data-theme="glass"] .chatbot {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+[data-theme="glass"] .chatbot header {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .chatbot-toggler {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .mic-btn {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .bot-icon {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .incoming .chat-content {
+    background: var(--incoming-chat-background);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .outgoing .chat-content {
+    background: var(--outgoing-chat-background);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="glass"] .chat-input {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Glass Theme Animations */
+[data-theme="glass"] .typing-dot {
+    animation: glassPulse 1.4s ease-in-out infinite;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+@keyframes glassPulse {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[data-theme="glass"] .chatbot-toggler:hover {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,1,0" />
+    
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    
+    <!-- Lokale Konfiguration (falls vorhanden) -->
+    <script src="config-local.js" onerror="console.log('Lokale Konfiguration nicht gefunden - verwende Platzhalter')"></script>
+    <!-- Basis-Konfiguration -->
+    <script src="config.js"></script>
+</head>
+<body class="matrix-theme animated-gradient">
+    <!-- Matrix Canvas -->
+    <canvas id="matrixCanvas"></canvas>
+    <!-- Theme Switcher -->
+    <div class="theme-switch-wrapper">
+        <div class="theme-switch">
+            <div class="switch-labels">
+                <span class="matrix active">Matrix</span>
+                <span class="business">Business</span>
+                <span class="terminal">Terminal</span>
+                <span class="glass">Glass</span>
+            </div>
+            <div class="switch-slider">
+                <div class="slider-highlight"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Theme Switcher -->
+<div class="ai-switcher-wrapper">
+    <div class="ai-switcher">
+        <div class="switch-labels-ai">
+            <span class="matrix active">ChatGpt</span>
+            <span class="business">Gemini</span>
+            <span class="terminal">Claude</span>
+            <span class="glass">Deepseek</span>
+        </div>
+        <div class="switch-slider">
+            <div class="slider-highlight"></div>
+        </div>
+    </div>
+</div>
+
+    <!-- Chatbot -->
+    <button class="chatbot-toggler">
+        <span class="material-symbols-rounded">forum</span>
+        <span class="material-symbols-outlined">cancel</span>
+    </button>
+    <div class="chatbot">
+        <header>
+            <h2>Chatbot</h2>
+            <span class="close-btn material-symbols-outlined">cancel</span>
+        </header>
+        <ul class="chatbox">
+            <li class="chat incoming">
+                <div class="chat-content">
+                    <p>Hallo! 👋<br>Wie kann ich dir helfen?</p>
+                </div>
+            </li>
+        </ul>
+        <div class="chat-input">
+            <textarea placeholder="Gib deine Nachricht ein..." required></textarea>
+            <span id="send-btn" class="material-symbols-rounded send-btn">send</span>
+            <button class="mic-btn">
+                <div class="ripple"></div>
+                <span class="material-symbols-rounded">mic</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Firebase Initialisierung -->
+    <script src="initFirebase.js"></script>
+    
+    <!-- Chat-Funktionen -->
+    <script src="firebase-config.js"></script>
+    
+    <!-- Haupt-Skripte -->
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+    <script src="audioHandler.js"></script>
+    <script src="chatGpt.js"></script>
+    <script src="themeSwitcher.js"></script>
+</body>
+</html>

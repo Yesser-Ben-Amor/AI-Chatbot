@@ -1,0 +1,88 @@
+/* Business Theme */
+[data-theme="business"] {
+    --chat-background: #ffffff;
+    --chat-header: #2c3e50;
+    --chat-header-text: #ffffff;
+    --chat-input-background: #f5f6fa;
+    --chat-border: #e1e8ed;
+    --chat-text: #2c3e50;
+    --chat-placeholder: #95a5a6;
+    --chat-dot: #3498db;
+    --incoming-chat-background: #f5f6fa;
+    --outgoing-chat-background: #3498db;
+    --incoming-chat-text: #2c3e50;
+    --outgoing-chat-text: #ffffff;
+}
+
+[data-theme="business"] .chatbot {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--chat-border);
+}
+
+[data-theme="business"] .chatbot header {
+    border-bottom: 1px solid var(--chat-border);
+}
+
+[data-theme="business"] .chatbot-toggler {
+    background: #3498db;
+    transition: all 0.3s ease;
+}
+
+[data-theme="business"] .mic-btn {
+    background: #3498db;
+    transition: all 0.3s ease;
+}
+
+[data-theme="business"] .bot-icon {
+    background: #3498db;
+}
+
+[data-theme="business"] .incoming .chat-content {
+    background: var(--incoming-chat-background);
+    color: var(--incoming-chat-text);
+    border: 1px solid var(--chat-border);
+}
+
+[data-theme="business"] .outgoing .chat-content {
+    background: var(--outgoing-chat-background);
+    color: var(--outgoing-chat-text);
+}
+
+[data-theme="business"] .chat-input {
+    border-top: 1px solid var(--chat-border);
+}
+
+/* Business Theme Animations */
+[data-theme="business"] .typing-dot {
+    animation: businessPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes businessPulse {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[data-theme="business"] .chatbot-toggler:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+[data-theme="business"] .mic-btn:hover {
+    background: #2980b9;
+}
+
+/* Business Theme Specific Styles */
+[data-theme="business"] textarea:focus {
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+[data-theme="business"] .close-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}

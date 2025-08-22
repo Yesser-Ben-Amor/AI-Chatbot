@@ -1,0 +1,71 @@
+/* Cyber Theme */
+[data-theme="cyber"] {
+    --chat-background: #0a0a1f;
+    --chat-header: #1a1a3c;
+    --chat-header-text: #00ffff;
+    --chat-input-background: #141428;
+    --chat-border: #2a2a4a;
+    --chat-text: #00ffff;
+    --chat-placeholder: #4d4dff;
+    --chat-dot: #00ffff;
+    --incoming-chat-background: #1a1a3c;
+    --outgoing-chat-background: #2a2a4a;
+    --incoming-chat-text: #00ffff;
+    --outgoing-chat-text: #00ffff;
+}
+
+[data-theme="cyber"] .chatbot {
+    box-shadow: 0 0 128px 0 rgba(0, 255, 255, 0.1),
+                0 32px 64px -48px rgba(0, 255, 255, 0.5);
+    border: 1px solid #00ffff33;
+}
+
+[data-theme="cyber"] .chatbot-toggler {
+    background: linear-gradient(45deg, #1a1a3c, #2a2a4a);
+    border: 1px solid #00ffff33;
+}
+
+[data-theme="cyber"] .mic-btn {
+    background: #1a1a3c;
+    border: 1px solid #00ffff33;
+}
+
+[data-theme="cyber"] .bot-icon {
+    background: #1a1a3c;
+    border: 1px solid #00ffff33;
+}
+
+[data-theme="cyber"] .incoming .chat-content {
+    background: var(--incoming-chat-background);
+    color: var(--incoming-chat-text);
+    border: 1px solid #00ffff33;
+}
+
+[data-theme="cyber"] .outgoing .chat-content {
+    background: var(--outgoing-chat-background);
+    color: var(--outgoing-chat-text);
+    border: 1px solid #00ffff33;
+}
+
+/* Cyber Theme Animations */
+[data-theme="cyber"] .typing-dot {
+    animation: cyberPulse 1.4s ease-in-out infinite;
+    border: 1px solid #00ffff33;
+}
+
+@keyframes cyberPulse {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+        box-shadow: 0 0 5px #00ffff;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 15px #00ffff;
+    }
+}
+
+[data-theme="cyber"] .chatbot-toggler:hover {
+    box-shadow: 0 0 15px #00ffff;
+}

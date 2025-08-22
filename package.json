@@ -1,0 +1,24 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "Ein moderner AI-Chatbot mit verschiedenen Themes und Firebase-Integration",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Entwicklungsversion - verwende config-local.js' && python3 -m http.server 8000",
+    "build": "node build.js",
+    "deploy": "npm run build && echo 'Deployment-Version erstellt in dist/'",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "chatbot",
+    "ai",
+    "firebase",
+    "openai",
+    "javascript"
+  ],
+  "author": "Yesser Ben Amor",
+  "license": "MIT",
+  "devDependencies": {
+    "fs-extra": "^11.1.1"
+  }
+}

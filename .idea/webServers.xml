@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="ddcb16f1-f125-4107-9196-c7b848999deb" name="yesser (project level)" url="http://yesser-ben-amor.developerakademie.net">
+        <fileTransfer host="yesser-ben-amor.developerakademie.net" port="21">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,62 @@
+/* Matrix Theme */
+[data-theme="matrix"] {
+    --chat-background: #000000;
+    --chat-header: #003300;
+    --chat-header-text: #00ff00;
+    --chat-input-background: #001a00;
+    --chat-border: #004d00;
+    --chat-text: #00ff00;
+    --chat-placeholder: #00b300;
+    --chat-dot: #00ff00;
+    --incoming-chat-background: #003300;
+    --outgoing-chat-background: #006600;
+    --incoming-chat-text: #00ff00;
+    --outgoing-chat-text: #00ff00;
+}
+
+[data-theme="matrix"] .chatbot {
+    box-shadow: 0 0 128px 0 rgba(0, 255, 0, 0.1),
+                0 32px 64px -48px rgba(0, 255, 0, 0.5);
+}
+
+[data-theme="matrix"] .chatbot-toggler {
+    background: linear-gradient(45deg, #003300, #006600);
+}
+
+[data-theme="matrix"] .mic-btn {
+    background: #006600;
+}
+
+[data-theme="matrix"] .bot-icon {
+    background: #004d00;
+}
+
+[data-theme="matrix"] .incoming .chat-content {
+    background: var(--incoming-chat-background);
+    color: var(--incoming-chat-text);
+}
+
+[data-theme="matrix"] .outgoing .chat-content {
+    background: var(--outgoing-chat-background);
+    color: var(--outgoing-chat-text);
+}
+
+/* Matrix Theme Animations */
+[data-theme="matrix"] .typing-dot {
+    animation: matrixPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes matrixPulse {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[data-theme="matrix"] .chatbot-toggler:hover {
+    box-shadow: 0 0 15px #00ff00;
+}

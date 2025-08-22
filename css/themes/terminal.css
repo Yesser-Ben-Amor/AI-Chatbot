@@ -1,0 +1,86 @@
+/* Terminal Theme */
+[data-theme="terminal"] {
+    --chat-background: #1a1a1a;
+    --chat-header: #2a2a2a;
+    --chat-header-text: #33ff33;
+    --chat-input-background: #1a1a1a;
+    --chat-border: #333333;
+    --chat-text: #33ff33;
+    --chat-placeholder: #4d994d;
+    --chat-dot: #33ff33;
+    --incoming-chat-background: #2a2a2a;
+    --outgoing-chat-background: #333333;
+    --incoming-chat-text: #33ff33;
+    --outgoing-chat-text: #33ff33;
+}
+
+[data-theme="terminal"] .chatbot {
+    box-shadow: 0 0 128px 0 rgba(51, 255, 51, 0.1),
+                0 32px 64px -48px rgba(51, 255, 51, 0.5);
+    border-radius: 0;
+    font-family: 'Courier New', monospace;
+}
+
+[data-theme="terminal"] .chatbot header {
+    border-bottom: 1px solid #33ff33;
+}
+
+[data-theme="terminal"] .chatbot-toggler {
+    background: #2a2a2a;
+    border: 1px solid #33ff33;
+    border-radius: 0;
+}
+
+[data-theme="terminal"] .mic-btn {
+    background: #2a2a2a;
+    border: 1px solid #33ff33;
+    border-radius: 0;
+}
+
+[data-theme="terminal"] .bot-icon {
+    background: #2a2a2a;
+    border: 1px solid #33ff33;
+    border-radius: 0;
+}
+
+[data-theme="terminal"] .incoming .chat-content {
+    background: var(--incoming-chat-background);
+    color: var(--incoming-chat-text);
+    border-radius: 0;
+    border: 1px solid #33ff33;
+}
+
+[data-theme="terminal"] .outgoing .chat-content {
+    background: var(--outgoing-chat-background);
+    color: var(--outgoing-chat-text);
+    border-radius: 0;
+    border: 1px solid #33ff33;
+}
+
+[data-theme="terminal"] .chat-input {
+    border-top: 1px solid #33ff33;
+}
+
+[data-theme="terminal"] textarea {
+    font-family: 'Courier New', monospace;
+}
+
+/* Terminal Theme Animations */
+[data-theme="terminal"] .typing-dot {
+    animation: terminalBlink 1s step-end infinite;
+    border-radius: 0;
+}
+
+@keyframes terminalBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+[data-theme="terminal"] .chatbot-toggler:hover {
+    background: #33ff33;
+    color: #000000;
+}

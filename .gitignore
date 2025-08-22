@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Lokale Konfiguration mit API Keys
+config-local.js
+
+# Node modules
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Build directories
+dist/
+build/
+
+# Deployment mit echten API Keys
+dist-with-keys/
